@@ -4,6 +4,8 @@ Phone: 360-850-7876
 Email: wesleyaweaverjr@gmail.com  
 LinkedIn: https://www.linkedin.com/in/wesley-weaver-31726629/  
 GitHub: https://github.com/penpro  
+Metaverse: Oriins: https://store.steampowered.com/app/1602810/Metaverse_Origins/
+Trigonometry Tools: https://store.steampowered.com/app/3622460/Trigonometry_Tools/
 
 ---
 
