@@ -11,7 +11,7 @@ Trigonometry Tools: https://store.steampowered.com/app/3622460/Trigonometry_Tool
 ---
 
 ## Professional Summary
-Engineer and founder who ships end to end: local LLM desktop apps (Rust, TypeScript, llama.cpp), full-stack web apps on AWS (React, Express, MySQL, Lambda, DynamoDB), and Unreal Engine games live on Steam. Runs Penumbra Tech, a one-person consulting and software practice that takes client work from diagnosis to production, with customer-facing technical delivery since 2016. Background in Navy nuclear power, radiological controls, and critical data center facilities gives a reliability, procedure, and root-cause discipline that carries into software. Pursuing a B.S. in Computer Science at Olympic College.
+Engineer and founder who ships end to end: local LLM desktop apps (Rust, TypeScript, llama.cpp), one of them in use at a law firm to keep client information out of the cloud; full-stack web apps on AWS (React, Express, MySQL, Lambda, DynamoDB), and Unreal Engine games live on Steam. Runs Penumbra Tech, a one-person consulting and software practice that takes client work from diagnosis to production, with customer-facing technical delivery since 2016. Background in Navy nuclear power, radiological controls, and critical data center facilities gives a reliability, procedure, and root-cause discipline that carries into software. Pursuing a B.S. in Computer Science at Olympic College (expected Fall 2027).
 
 ## Specialties (from LinkedIn)
 - IT infrastructure, administration, and development
@@ -41,6 +41,8 @@ Engineer and founder who ships end to end: local LLM desktop apps (Rust, TypeScr
 
 ### CEO, Penumbra Group Inc
 Greater Seattle Area | Jan 2016 to Present
+- South Kitsap School District: deployed the district's entire Wi-Fi network hardware and infrastructure and its Chromebook expansion under a state-issued bond contract.
+- Starbucks: deployed 20+ technology suites for new Starbucks stores throughout the Pacific Northwest.
 - Provide technology consulting and hands-on delivery for IT infrastructure, systems deployment, and operations enablement across enterprise and SMB clients.
 - Lead project scoping, estimation, vendor coordination, and implementation, with emphasis on reliability, documentation, and maintainable operations.
 - Built operating procedures, safety practices, SLAs, and vendor management routines to support repeatable client delivery.
@@ -51,6 +53,7 @@ Greater Seattle Area | Jan 2016 to Present
 Kitsap County, WA | Mar 2015 to Present
 - Run a one-person consulting and software practice covering custom software, AWS cloud and backend, Unreal Engine development, and performance and reliability work.
 - Fixed-scope engagement model: one-week paid diagnostic with written plan and fixed-price quote, 4 to 6 week build sprints with weekly demos, and retainer support.
+- Harambe Law: the firm uses Aphelion, my local AI desktop app, so AI help with client matters never sends client information to the cloud.
 - Repair360 Auto (Port Orchard, WA): rebuilt the shop's site as a single-file vanilla JS front end embedded in Wix, with JSON-LD structured data; owner reports weekly calls and car count rose from 20 to 30 to 40 to 50.
 - Tug Comanche (ATA-202) Historical Rescue Foundation: built the nonprofit's Node/Express and MySQL site with Givebutter donations, Amazon SES email with bounce handling, a role-based board portal, and grant PDF generation; transcribed 159 supporter records from paper sign-in sheets.
 - Yūki's Sacred Space: Node/Express and MySQL site behind nginx and PM2, with accessibility and SEO work and five printable CBT workbooks.
@@ -109,6 +112,7 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 
 #### Aphelion: local AI desktop app (open source, MIT) | https://github.com/penpro/Aphelion
 - Runs AI models entirely on the user's machine with no cloud or account; works offline after a one-time model download.
+- In use at Harambe Law to keep client information out of the cloud.
 - Tauri v2 shell with a Rust core that owns all file and process I/O and launches a bundled llama.cpp server on 127.0.0.1; React 18, TypeScript, and Vite front end.
 - Auto-selects a GGUF model sized to detected GPU memory; Vulkan on Windows and Linux, Metal on macOS. Five workspaces share one loaded engine.
 - Character and group chat, story writing, branching dialogue trees, and an expert assistant with personas; answers from a user-granted document folder; generates PDFs via Typst plus code, HTML, and Markdown files; optional vision model.
@@ -218,7 +222,7 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 
 ## Education and Training
 
-### Bachelor's Degree, Computer Science (In Progress)
+### B.S. Computer Science, Olympic College (expected Fall 2027)
 Focus: Software Development | Seattle-Tacoma Area, WA
 - Ongoing coursework across software development, data structures, systems programming, digital logic and FPGA, discrete mathematics, and related topics.
 
