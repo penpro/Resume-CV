@@ -118,7 +118,7 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 - Private AI workspace for real documents, built on the Aphelion shell (Tauri v2, Rust, React, TypeScript, llama.cpp).
 - Routes questions to editable expert rule-sets (Code, Writing, Photography, user-defined); retrieves only relevant passages from a granted folder into context.
 - In progress: Google Drive export of Docs, Sheets, and Slides into local context using a restricted scope; Yjs-based collaboration; running the executable as a local stdio MCP server so an agent can drive the live app.
-- Windows NSIS installer. 168+ commits.
+- Windows NSIS installer. 195+ commits.
 
 #### Precognition: generative-model evaluation harness (Python, private)
 - Research harness testing whether cheap internal signals from a diffusion model can rank candidate prompts before paying for a full generation, run on SDXL on a single RTX 4090.
