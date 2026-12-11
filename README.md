@@ -50,9 +50,9 @@ Greater Seattle Area | Jan 2016 to Present
 - Manage hiring, training, and P&L responsibilities for client services operations.
 - Delivered projects spanning data center support, facility engineering coordination, and network deployments.
 
-### Owner and Engineer, Penumbra Tech (formerly Penumbra PC)
+### Owner and Applied AI Engineer, Penumbra Tech (formerly Penumbra PC)
 Kitsap County, WA | Mar 2015 to Present
-- Run a one-person consulting and software practice covering custom software, AWS cloud and backend, Unreal Engine development, and performance and reliability work.
+- Run a one-person applied AI and software consultancy. Focus: private LLM deployments for clients whose data cannot leave the building, built on my own products (Aphelion, Syzygy), plus custom software, AWS cloud and backend, Unreal Engine development, and performance and reliability work.
 - Fixed-scope engagement model: one-week paid diagnostic with written plan and fixed-price quote, 4 to 6 week build sprints with weekly demos, and retainer support.
 - Harambe Law: the attorney and three staff have used Aphelion, my local AI desktop app, for two months, so AI help with client matters never sends client information to the cloud.
 - Repair360 Auto (Port Orchard, WA): rebuilt the shop's site as a single-file vanilla JS front end embedded in Wix, with JSON-LD structured data; owner reports weekly calls and car count rose from 20 to 30 to 40 to 50.
