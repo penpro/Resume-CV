@@ -1,7 +1,8 @@
 # Wesley A. Weaver Jr.
 Seattle-Tacoma Area, WA  
 Phone: 360-850-7876  
-Email: wesleyaweaverjr@gmail.com  
+Email: wesleyaweaverjr@gmail.com | wesley@penumbra-tech.com  
+Website: https://penumbra-tech.com  
 LinkedIn: https://www.linkedin.com/in/wesley-weaver-31726629/  
 GitHub: https://github.com/penpro  
 Metaverse Origins: https://store.steampowered.com/app/1602810/Metaverse_Origins/  
@@ -10,7 +11,7 @@ Trigonometry Tools: https://store.steampowered.com/app/3622460/Trigonometry_Tool
 ---
 
 ## Professional Summary
-CEO and technology consultant with a decade-plus track record delivering IT infrastructure, field engineering, and critical facilities support for enterprise and SMB clients. Leads Penumbra Group Inc, providing reliability-focused consulting across networking, systems deployment, and operations enablement. Currently pursuing a Bachelor's degree in Computer Science with a focus on software development, with active projects in Java, C and C++, Unreal Engine C++, embedded systems, and digital logic.
+Engineer and founder who ships end to end: local LLM desktop apps (Rust, TypeScript, llama.cpp), full-stack web apps on AWS (React, Express, MySQL, Lambda, DynamoDB), and Unreal Engine games live on Steam. Runs Penumbra Tech, a one-person consulting and software practice that takes client work from diagnosis to production, with customer-facing technical delivery since 2016. Background in Navy nuclear power, radiological controls, and critical data center facilities gives a reliability, procedure, and root-cause discipline that carries into software. Pursuing a B.S. in Computer Science at Olympic College.
 
 ## Specialties (from LinkedIn)
 - IT infrastructure, administration, and development
@@ -19,6 +20,11 @@ CEO and technology consultant with a decade-plus track record delivering IT infr
 - Analytical chemistry
 
 ## Core Strengths
+- LLM application engineering: local inference (llama.cpp, GGUF, Vulkan/Metal), document-grounded assistants, expert routing, tool/file output, MCP integration
+- Full-stack web development: React, TypeScript, Node/Express, MySQL, Stripe, auth and sessions, accessibility and SEO
+- Cloud and backend: AWS (EC2, Lambda, DynamoDB, S3, CloudFront, SES), nginx, PM2, CI and CD
+- Performance and reliability: k6 load testing, live telemetry dashboards, incident response, security hardening
+- Agent-driven testing and auditing: live-engine test harnesses and multi-agent adversarial code audits
 - Technology consulting: assessment, design, deployment, documentation, and operational handoff
 - Systems architecture and integration across on-prem and hybrid environments
 - Reliability engineering, operations, and compliance in safety-critical environments
@@ -41,8 +47,13 @@ Greater Seattle Area | Jan 2016 to Present
 - Manage hiring, training, and P&L responsibilities for client services operations.
 - Delivered projects spanning data center support, facility engineering coordination, and network deployments.
 
-### Owner, Penumbra PC (Penumbra.Tech)
-Pacific Northwest | Mar 2015 to Present
+### Owner and Engineer, Penumbra Tech (formerly Penumbra PC)
+Kitsap County, WA | Mar 2015 to Present
+- Run a one-person consulting and software practice covering custom software, AWS cloud and backend, Unreal Engine development, and performance and reliability work.
+- Fixed-scope engagement model: one-week paid diagnostic with written plan and fixed-price quote, 4 to 6 week build sprints with weekly demos, and retainer support.
+- Repair360 Auto (Port Orchard, WA): rebuilt the shop's site as a single-file vanilla JS front end embedded in Wix, with JSON-LD structured data; owner reports weekly calls and car count rose from 20 to 30 to 40 to 50.
+- Tug Comanche (ATA-202) Historical Rescue Foundation: built the nonprofit's Node/Express and MySQL site with Givebutter donations, Amazon SES email with bounce handling, a role-based board portal, and grant PDF generation; transcribed 159 supporter records from paper sign-in sheets.
+- Yūki's Sacred Space: Node/Express and MySQL site behind nginx and PM2, with accessibility and SEO work and five printable CBT workbooks.
 - Built a client services brand focused on IT infrastructure, troubleshooting, and regional field deployments.
 - Negotiated vendor and import agreements and managed inventory and sales records.
 - Provided hands-on implementation, diagnostics, and customer support for regional customers.
@@ -94,6 +105,88 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 
 ## Selected Projects (Master List)
 
+### LLM and AI Applications
+
+#### Aphelion: local AI desktop app (open source, MIT) | https://github.com/penpro/Aphelion
+- Runs AI models entirely on the user's machine with no cloud or account; works offline after a one-time model download.
+- Tauri v2 shell with a Rust core that owns all file and process I/O and launches a bundled llama.cpp server on 127.0.0.1; React 18, TypeScript, and Vite front end.
+- Auto-selects a GGUF model sized to detected GPU memory; Vulkan on Windows and Linux, Metal on macOS. Five workspaces share one loaded engine.
+- Character and group chat, story writing, branching dialogue trees, and an expert assistant with personas; answers from a user-granted document folder; generates PDFs via Typst plus code, HTML, and Markdown files; optional vision model.
+- Ships for Windows, macOS (Apple Silicon), and Linux x64. 128+ commits.
+
+#### Syzygy: local-first AI document workspace (open source, MIT) | https://github.com/penpro/Syzygy
+- Private AI workspace for real documents, built on the Aphelion shell (Tauri v2, Rust, React, TypeScript, llama.cpp).
+- Routes questions to editable expert rule-sets (Code, Writing, Photography, user-defined); retrieves only relevant passages from a granted folder into context.
+- In progress: Google Drive export of Docs, Sheets, and Slides into local context using a restricted scope; Yjs-based collaboration; running the executable as a local stdio MCP server so an agent can drive the live app.
+- Windows NSIS installer. 195+ commits.
+
+#### Precognition: generative-model evaluation harness (Python, private)
+- Research harness testing whether cheap internal signals from a diffusion model can rank candidate prompts before paying for a full generation, run on SDXL on a single RTX 4090.
+- Built determinism gates first: identical requests reproduce pixel-identical images, and attention capture is verified not to change output (recomputed attention matches the UNet's own, cosine 1.0).
+- Automated evaluator scores requirement satisfaction at 0.25 s per image against 4.6 s per SDXL generation; baseline of 120 tasks x 2 seeds broken out by category (counting 0.35, spatial 0.73, color 0.88); human-labelling tool built to validate the evaluator before trusting it.
+- Scoped a third-party spec down by roughly 5x, deferring FastAPI, Postgres, and MLflow until a gate justified them.
+
+#### Erdős Problem 488 sandbox (Lean 4, Rust) | https://github.com/penpro/Erdos-Sandbox
+- Adversarial multi-AI research workflow on an open combinatorics problem: the smallest case is machine-verified in Lean with no `sorry`; the next case is assembled from Lean, paper theorems, and exact Rust certificates, each labeled at its true strength.
+- Every claim went through hostile source-level audits, external design reviews, and blind re-derivation and re-implementation runs with calibration controls; published a plain-language write-up so mathematicians can check it without Lean experience. 118 commits.
+
+#### Offline Voice Concierge (in development)
+- Self-contained local LLM with local speech recognition, designed as a voice assistant for a short-term rental: house tours, appliance walk-throughs, guest Q&A, and smart-home control without Google or Alexa and without internet.
+
+#### Generative Media Pipelines (personal R&D)
+- Local video generation pipeline in WanGP for consistent characters: LoRA training strategy, dataset curation, and macro templating.
+- ComfyUI reference-image generation feeding 3D asset creation for Metaverse: Origins.
+- Local LLM stacks (KoboldCpp, SillyTavern) and Whisper-based speech recovery from noisy recordings.
+
+### Games and Engine Tooling
+
+#### Metaverse: Origins (Steam Early Access since May 2021) | https://store.steampowered.com/app/1602810/Metaverse_Origins/
+- Solo-built open-world survival and civilization game, now rebuilt in Unreal Engine 5.8 (repo MO57, 1,696 commits) after earlier UE 4.27 and UE 5.6 generations (516 commits of history, 2021 to 2025). Shipping builds go to the live Steam app; latest upload November 2026.
+- 150,000+ lines across 500+ files and 15 subsystems: deterministic seeded world generation (plates, rivers, caves, biomes), diggable voxel terrain whose edits replicate in co-op and persist in saves, PCG vegetation, an anatomy-based medical and survival model, crafting, weather, and CommonUI menus. Up to eight players share one world.
+- 233 Python tools in the repo: Blender automation for buildings, items, and icons; PCG budget and stocking analysis; perf capture and experiment runs; shipping packaging; a bug-report receiver; and scripted asset patches. UI is generated from specs through a Python build tool rather than hand-edited.
+- Built a file-driven bridge (PowerShell and Python) that lets an AI agent boot fresh saves, drive menus and game events, read live simulation state, and run multi-frame UI tests with pass/fail results; batch verification scripts check each change.
+- Ran a 17-agent adversarial audit (40 adversarial verifications across 500+ files) that surfaced 9 critical and 48 high-severity defects; all criticals fixed and verified.
+- SQLite-backed utility for game data tables.
+
+#### Penumbra (Rust, in development)
+- Single-player ASCII fantasy survival RPG in Rust and macroquad: a MUD-like surface over deep simulation, with a headless test harness of about 185 tests.
+
+#### Facet (design package)
+- Complete build documentation for a dual-scale hex economy builder in Unreal Engine 5.
+
+#### Trigonometry Tools (Steam, free, April 2025) | https://store.steampowered.com/app/3622460/Trigonometry_Tools/
+- Unit-circle drill game taken through the full Steam release process.
+
+### Web, Cloud, and Reliability
+
+#### Diagnostics and Load-Testing Dashboard | https://penumbra-tech.com/projects/diagnostics
+- Node.js, Express, Server-Sent Events, k6, MySQL, PM2: live latency percentiles, req/s, and CPU and memory streamed once per second.
+- 128-bit per-run bypass token to test through maintenance mode; runtime toggles for rate limiting and maintenance mode with no restart; automatic teardown.
+- Overload run: 226,671 requests in 240 s at about 944 req/s with zero failures (p95 553 ms). Event-loop-block run demonstrated collapse to about 10 req/s, documented as a post-mortem.
+
+#### Penumbra Tech Platform | https://github.com/penpro/WebDevClass
+- React, Express, MySQL on AWS, with a serverless companion on Lambda, DynamoDB, and S3 benchmarked against the EC2 stack; public API guide with four rate-limit tiers; stack runs for about $15 per month.
+- Stripe subscription flow with Payment Element, idempotent webhooks via an events table, raw-body signature checks, and post-redirect polling.
+- Web apps: TaskTrackr (uploads with tiered limits, Stripe), MoodBoard (client-side Canvas collages), QuickNotes (session-scoped CRUD).
+- Published guides: six-week SaaS-rescue playbook (webhook ordering, health checks, nightly backups, nginx headers) and an AWS-signup-to-production DIY guide.
+
+#### Luminess Vibrations (client site)
+- Marketing site and lead-capture API for a Kitsap County sound-healing practice: static front end served by nginx, reverse-proxied Node 22 and Express API on MySQL 8 under PM2, TLS via certbot, deployed to EC2 with a git-pull-and-scripts model.
+
+#### Civic and Research Sites
+- PoliGraph: satirical static-site quiz measuring readiness to use state force across six axes, with left- and right-baited items, built for live video.
+- I Buy Hate: evidence-tiered investigation into who funds organized hate in the United States.
+- PUD feasibility research site for Kitsap County utility questions.
+
+#### Algorithms (Java)
+- Max flow (Edmonds-Karp), 2-SAT via implication graph and strongly connected components, Dijkstra with a priority queue, and B-tree search, insert, and delete.
+
+#### Study Tools and Browser Apps
+- Theory of Computation Review: 859 questions covering Sipser 3rd ed., Leitner-style scheduler, mock exams, DFA, NFA, and TM diagrams (vanilla JS, KaTeX, open source).
+- Toddler to Turing: 8 modules, 146 auto-graded questions, spaced repetition (open source).
+- CS 330 Databases Review: 280 questions over 52 cards, tested against MySQL 8.4.
+- Penumbra Music Visualizer: single 52 KB HTML file with zero dependencies; Web Audio FFT, BPM and key detection, nine visualizers, .webm export (open source, MIT).
+
 ### UnitCircleApp (Java, JavaFX)
 - Interactive trigonometry learning tool with special triangles, quadrant overlays, scoring, high scores, and practice analytics.
 - Implemented weighted question selection based on misses, timed modes, and UI testing enablement patterns.
@@ -102,10 +195,6 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 ### Unreal Engine C++ Systems Work (Gameplay and Framework Development)
 - BattleBlaster (Unreal Engine C++): gameplay systems, HUD messaging, and iterative debugging using Unreal build tooling.
 - Modular Unreal plugin architecture work (MOFramework and related subsystems): identity and GUID tracking, interaction validation, server-authoritative handling, persistence and save and load patterns, and subsystem-based organization.
-
-### Published Software
-- Metaverse Origins (Steam): https://store.steampowered.com/app/1602810/Metaverse_Origins/  
-- Trigonometry Tools (Steam): https://store.steampowered.com/app/3622460/Trigonometry_Tools/  
 
 ### Digital Logic and FPGA Labs (Verilog)
 - Seven-segment display drivers, switch debouncing, SOP and POS logic implementations, and sequential logic exercises.
@@ -168,11 +257,23 @@ Training and operational qualification pipeline covering reactor operations, saf
 - Royalty Magazine (publication listing on LinkedIn)
 
 ### Programming and Scripting
-- C++, Java, Python, Verilog, Bash, PowerShell
+- TypeScript, JavaScript, Python, Rust, C++, Java, SQL, Lean 4, Verilog, Bash, PowerShell
 - Coursework and project-driven use of testing frameworks (JUnit and related tooling)
 
+### AI and LLM Tooling
+- llama.cpp, GGUF models, Vulkan and Metal inference, model selection by available VRAM
+- Document-grounded assistants, expert/persona routing, Model Context Protocol (MCP) servers
+- Agent-driven test harnesses, multi-agent code audits, and adversarial multi-AI verification of research claims
+- Generative-model evaluation: SDXL harnesses, determinism gates, automated evaluators validated against human labels
+- ComfyUI, WanGP, LoRA training and dataset curation, Whisper, KoboldCpp, SillyTavern
+
+### Web and Cloud
+- React 18, Vite, Tauri v2, Node.js, Express, MySQL, SQLite, Yjs, Stripe, Givebutter
+- AWS: EC2, Lambda, DynamoDB, S3, CloudFront, SES
+- nginx, PM2, certbot, k6, Server-Sent Events, JSON-LD, KaTeX, Web Audio, HTML Canvas, Typst
+
 ### Platforms, Tools, and Development
-- Unreal Engine (C++), JavaFX, Git and GitHub, CI and CD, Docker (basics)
+- Unreal Engine 5 (C++, CommonUI, PCG, voxel terrain, co-op replication), Blender Python automation, Rust macroquad, JavaFX, Git and GitHub, CI and CD, Docker (basics)
 - Windows and Linux administration, remote support, field deployment tooling
 - IDEs and tooling including Visual Studio and related debugging workflows
 
@@ -194,6 +295,6 @@ Training and operational qualification pipeline covering reactor operations, saf
 ---
 
 ## Additional Information
-Open to systems architecture and software development roles that bridge engineering, operations, and implementation. Willing to travel for stakeholder work and site engagements.
+Open to forward-deployed, applied AI, and software engineering roles that bridge engineering, operations, and customer delivery. Willing to travel for customer and site engagements.
 
-Last updated: 2026-01-23
+Last updated: 2026-12-11
