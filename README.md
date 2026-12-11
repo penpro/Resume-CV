@@ -41,8 +41,9 @@ Engineer and founder who ships end to end: local LLM desktop apps (Rust, TypeScr
 
 ### CEO, Penumbra Group Inc
 Greater Seattle Area | Jan 2016 to Present
-- South Kitsap School District: deployed the district's entire Wi-Fi network hardware and infrastructure and its Chromebook expansion under a state-issued bond contract.
-- Starbucks: deployed 20+ technology suites for new Starbucks stores throughout the Pacific Northwest.
+- South Kitsap School District (2017, state-issued bond contract): deployed the district's entire Wi-Fi hardware and infrastructure across 16 schools, with 150+ access points and 100+ km of cable supporting about 6,000 Chromebooks, plus the network stack and remote-access integration for Micro K12, the service provider. Zero callbacks.
+- Starbucks (2018 to 2019): deployed the technology suites for 20+ new stores across the Pacific Northwest (networks, POS, kiosks, building-control IoT, menu boards, servers, and camera systems), coordinating a different vendor for each system at each store. Zero callbacks.
+- Healthcare Realty Trust (2019 to 2021): deployed infrastructure, hardware, servers, network stack, Wi-Fi, and access control at five offices in AA-rated commercial properties during rapid healthcare expansion under COVID restrictions. Zero callbacks.
 - Provide technology consulting and hands-on delivery for IT infrastructure, systems deployment, and operations enablement across enterprise and SMB clients.
 - Lead project scoping, estimation, vendor coordination, and implementation, with emphasis on reliability, documentation, and maintainable operations.
 - Built operating procedures, safety practices, SLAs, and vendor management routines to support repeatable client delivery.
@@ -53,7 +54,7 @@ Greater Seattle Area | Jan 2016 to Present
 Kitsap County, WA | Mar 2015 to Present
 - Run a one-person consulting and software practice covering custom software, AWS cloud and backend, Unreal Engine development, and performance and reliability work.
 - Fixed-scope engagement model: one-week paid diagnostic with written plan and fixed-price quote, 4 to 6 week build sprints with weekly demos, and retainer support.
-- Harambe Law: the firm uses Aphelion, my local AI desktop app, so AI help with client matters never sends client information to the cloud.
+- Harambe Law: the attorney and three staff have used Aphelion, my local AI desktop app, for two months, so AI help with client matters never sends client information to the cloud.
 - Repair360 Auto (Port Orchard, WA): rebuilt the shop's site as a single-file vanilla JS front end embedded in Wix, with JSON-LD structured data; owner reports weekly calls and car count rose from 20 to 30 to 40 to 50.
 - Tug Comanche (ATA-202) Historical Rescue Foundation: built the nonprofit's Node/Express and MySQL site with Givebutter donations, Amazon SES email with bounce handling, a role-based board portal, and grant PDF generation; transcribed 159 supporter records from paper sign-in sheets.
 - Yūki's Sacred Space: Node/Express and MySQL site behind nginx and PM2, with accessibility and SEO work and five printable CBT workbooks.
@@ -112,7 +113,7 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 
 #### Aphelion: local AI desktop app (open source, MIT) | https://github.com/penpro/Aphelion
 - Runs AI models entirely on the user's machine with no cloud or account; works offline after a one-time model download.
-- In use at Harambe Law to keep client information out of the cloud.
+- In use at Harambe Law (an attorney and three staff, two months so far) to keep client information out of the cloud.
 - Tauri v2 shell with a Rust core that owns all file and process I/O and launches a bundled llama.cpp server on 127.0.0.1; React 18, TypeScript, and Vite front end.
 - Auto-selects a GGUF model sized to detected GPU memory; Vulkan on Windows and Linux, Metal on macOS. Five workspaces share one loaded engine.
 - Character and group chat, story writing, branching dialogue trees, and an expert assistant with personas; answers from a user-granted document folder; generates PDFs via Typst plus code, HTML, and Markdown files; optional vision model.
