@@ -120,7 +120,7 @@ Secretary and board leadership roles for a maritime heritage nonprofit operating
 - In progress: Google Drive export of Docs, Sheets, and Slides into local context using a restricted scope; Yjs-based collaboration; running the executable as a local stdio MCP server so an agent can drive the live app.
 - Windows NSIS installer. 195+ commits.
 
-#### Precognition: generative-model evaluation harness (Python, private)
+#### Precognition: generative-model evaluation harness (Python) | https://github.com/penpro/Precognition
 - Research harness testing whether cheap internal signals from a diffusion model can rank candidate prompts before paying for a full generation, run on SDXL on a single RTX 4090.
 - Built determinism gates first: identical requests reproduce pixel-identical images, and attention capture is verified not to change output (recomputed attention matches the UNet's own, cosine 1.0).
 - Automated evaluator scores requirement satisfaction at 0.25 s per image against 4.6 s per SDXL generation; baseline of 120 tasks x 2 seeds broken out by category (counting 0.35, spatial 0.73, color 0.88); human-labelling tool built to validate the evaluator before trusting it.
@@ -264,7 +264,7 @@ Training and operational qualification pipeline covering reactor operations, saf
 - llama.cpp, GGUF models, Vulkan and Metal inference, model selection by available VRAM
 - Document-grounded assistants, expert/persona routing, Model Context Protocol (MCP) servers
 - Agent-driven test harnesses, multi-agent code audits, and adversarial multi-AI verification of research claims
-- Generative-model evaluation: SDXL harnesses, determinism gates, automated evaluators validated against human labels
+- Generative-model evaluation: SDXL harnesses, determinism gates, automated evaluators with a human-labelling check built in
 - ComfyUI, WanGP, LoRA training and dataset curation, Whisper, KoboldCpp, SillyTavern
 
 ### Web and Cloud
@@ -278,7 +278,7 @@ Training and operational qualification pipeline covering reactor operations, saf
 - IDEs and tooling including Visual Studio and related debugging workflows
 
 ### Infrastructure and Networking
-- LAN and WAN fundamentals, LAN administration, basic cloud services exposure
+- LAN and WAN fundamentals, LAN administration
 - Field deployments, troubleshooting, and operational support patterns
 
 ### Hardware, Facilities, and Safety-Critical Operations
